@@ -1,0 +1,6 @@
+# view AndroidManifest.xml #generated:22
+-keep class com.gingerbread.framework.FrameworkService { <init>(...); }
+
+# view AndroidManifest.xml #generated:13
+-keep class com.gingerbread.multiplayer.GameActivity { <init>(...); }
+

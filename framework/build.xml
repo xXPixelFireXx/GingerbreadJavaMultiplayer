@@ -1,0 +1,9 @@
+<project name="Jpe188Framework" default="help">
+    <property file="local.properties" />
+    <property file="ant.properties" />
+    <loadproperties srcFile="project.properties" />
+    <fail
+        message="Set sdk.dir in local.properties to an Android SDK containing API 10."
+        unless="sdk.dir" />
+    <import file="${sdk.dir}/tools/ant/build.xml" />
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.gingerbread.framework">
+    <uses-sdk
+        android:minSdkVersion="10"
+        android:targetSdkVersion="10" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:label="JPE 1.8.8 Framework"
+        android:theme="@android:style/Theme.Black.NoTitleBar"
+        android:debuggable="false">
+        <activity
+            android:name=".FrameworkActivity"
+            android:label="JPE 1.8.8 Framework">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name=".FrameworkService"
+            android:exported="true" />
+    </application>
+</manifest>

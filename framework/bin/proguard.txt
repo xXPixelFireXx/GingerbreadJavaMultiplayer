@@ -1,0 +1,6 @@
+# view AndroidManifest.xml #generated:12
+-keep class com.gingerbread.framework.FrameworkActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:20
+-keep class com.gingerbread.framework.FrameworkService { <init>(...); }
+

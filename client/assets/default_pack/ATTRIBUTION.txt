@@ -1,0 +1,29 @@
+Bundled default-pack media is adapted from Luanti's Minetest Game:
+https://github.com/luanti-org/minetest_game/tree/9e895af6e9feb98332fa1a778001442f5669bc20
+
+The selected Minetest Game media is licensed under Creative Commons
+Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0):
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Texture credits for the retained Minetest Game tiles, as listed by Minetest
+Game:
+- default_stone.png and default_leaves.png: Cisoun
+- default_grass.png: TumeniNodes
+- default_grass_side.png: paramat, derived from a texture by TumeniNodes
+- default_dirt.png: random-geek, derived from a texture by Neuromancer
+- default_water.png: Cisoun
+- default_wood.png and default_stick.png: BlockMen
+- default_apple.png: celeron55
+
+The retained Minetest tiles in terrain.png and items.png are adaptations: the
+source tiles were arranged into the client's atlas layout, and the grass-side
+tile combines dirt with the transparent grass-side overlay. Those adapted
+tiles and their atlas composites are distributed under CC BY-SA 3.0.
+
+The additional Java 1.8.8 block/item variants, mobs.png, ui.png, and the
+blue-shirt generic player billboard are original pixel art generated for this
+project; they are not copied from Mojang assets and are dedicated to the
+public domain under CC0 1.0. The player billboard is an original generic
+avatar, not an official Steve skin. Numeric IDs and variant names in
+registry.txt come from the Java 1.8.8 protocol-47 catalog in minecraft-data.
+The complete ID/UV layout is documented in registry.txt.
